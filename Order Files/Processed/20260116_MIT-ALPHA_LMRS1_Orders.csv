@@ -1,0 +1,7 @@
+AccountID,Symbol,Date,Exchange,MaxExp,MaxNewExp,Action,IsExit,PctPosSize,Currency,Order Type,Lmt Price,ModelID,Time In Force,PriorClose,OrderRank,SpecialOrder,GoodTilTime,PriceCondition,IBAlgo,TradeID,SecType,Quantity
+,,,,,,,,,,,,,,,,,,,,,,
+DU6093038,APP,2026-01-16,AMEX,2,0.777778,BUY,0,0.107692,USD,MKT,598.29,LMRS1_SFM1,DAY,616.53,1,,,,,0,STK,18
+,,,,,,,,,,,,,,,,,,,,,,
+DU6093038,MDB,2026-01-16,AMEX,2,0.777778,BUY,0,0.10921,USD,MKT,404.48,LMRS1_SFM1,DAY,413.52,6,,,,,0,STK,27
+,,,,,,,,,,,,,,,,,,,,,,
+DU6093038,BIDU,2026-01-16,AMEX,2,0.777778,BUY,0,0.110488,USD,MKT,138.11,LMRS1_SFM1,DAY,141.26,8,,,,,0,STK,80

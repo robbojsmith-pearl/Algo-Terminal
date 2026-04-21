@@ -1,0 +1,5 @@
+AccountID,Symbol,Date,Exchange,MaxExp,MaxNewExp,Action,IsExit,PctPosSize,Currency,Order Type,Lmt Price,ModelID,Time In Force,PriorClose,OrderRank,SpecialOrder,GoodTilTime,PriceCondition,IBAlgo
+,,,,,,,,,,,,,,,,,,,
+DU6093038,AAPL,2025-11-13,SMART,2,0.777778,BUY,0,0.110299,USD,LMT,273,LMRS1_SFM1,DAY,274,1,,,,
+,,,,,,,,,,,,,,,,,,,
+DU6093038,TSLA,2025-11-13,SMART,2,0.777778,BUY,0,0.11094,USD,LMT,432,LMRS1_SFM1,DAY,435,5,,,,
